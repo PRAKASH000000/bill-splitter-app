@@ -1,0 +1,7 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bill Splitter — Free App</title>
+<style>body{font-family:system-ui;max-width:640px;margin:24px auto;padding:16px}input{width:100%;padding:12px;margin:6px 0}button{padding:12px 20px}</style></head>
+<body><h1>🧾 Bill Splitter</h1><p>Split restaurant/trip bills fairly. Free, no sign-up.</p>
+<label>Total ₹<input id="t" type="number" value="1200"></label><label>People<input id="n" type="number" value="4"></label>
+<label>Tip %<input id="tip" type="number" value="5"></label><p id="o"></p><button onclick="calc()">Split</button>
+<script>function calc(){let total=+t.value*(1+ +tip.value/100);o.textContent='Each pays ₹'+(total/Math.max(1,+n.value)).toFixed(2)+' (total ₹'+total.toFixed(2)+')'}calc()</script>
+<p><small>By Mr.Prakash</small></p></body></html>
